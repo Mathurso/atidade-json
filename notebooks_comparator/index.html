@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comparador de Notebooks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>Comparador de Notebooks</h1>
+    <div class="controls">
+      <label for="perfil">Mostrar recomendações para:</label>
+      <select id="perfil">
+        <option value="">— Todos —</option>
+      </select>
+
+      <input id="search" placeholder="Buscar por modelo, CPU ou GPU..." />
+
+      <button id="clear">Limpar filtros</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="notebooks-container" class="grid" aria-live="polite"></section>
+
+    <aside id="compare-panel" class="compare-panel hidden">
+      <h2>Comparar (selecione 2 - 3)</h2>
+      <div id="selected-list"></div>
+      <button id="show-compare" class="primary">Comparar agora</button>
+      <button id="clear-selection">Limpar seleção</button>
+    </aside>
+
+    <section id="comparison-result" class="comparison-result hidden" aria-live="polite">
+      <button id="close-compare" class="close">✕</button>
+      <h2>Comparação</h2>
+      <div id="comparison-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto: Consumo de API estática + interface comparativa — entregue por você</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

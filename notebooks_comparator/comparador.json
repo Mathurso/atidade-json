@@ -1,0 +1,49 @@
+[
+   {
+     "modelo": "Acer Predator Helios 300",
+     "processador": "Intel Core i7-11800H",
+     "ram": "16GB DDR4",
+     "ssd": "512GB NVMe",
+     "tela": "15.6\" Full HD 144Hz",
+     "gpu": "NVIDIA GeForce RTX 3060",
+     "sistema_operacional": "Windows 11 Home"
+   },
+   {
+     "modelo": "Apple MacBook Pro 14",
+     "processador": "Apple M1 Pro",
+     "ram": "16GB Unified",
+     "ssd": "512GB SSD",
+     "tela": "14\" Liquid Retina XDR",
+     "gpu": "Apple GPU 14-core",
+     "sistema_operacional": "macOS Sonoma"
+   },
+   {
+     "modelo": "Dell XPS 15",
+     "processador": "Intel Core i7-12700H",
+     "ram": "16GB DDR5",
+     "ssd": "1TB NVMe",
+     "tela": "15.6\" 3.5K OLED",
+     "gpu": "NVIDIA GeForce RTX 3050 Ti",
+     "sistema_operacional": "Windows 11 Pro"
+   },
+   {
+     "modelo": "Lenovo ThinkPad X1 Carbon Gen 11",
+     "processador": "Intel Core i7-1355U",
+     "ram": "16GB LPDDR5",
+     "ssd": "512GB NVMe",
+     "tela": "14\" WUXGA",
+     "gpu": "Intel Iris Xe Graphics",
+     "sistema_operacional": "Windows 11 Pro"
+   },
+   {
+     "modelo": "Asus ROG Zephyrus G15",
+     "processador": "AMD Ryzen 9 5900HS",
+     "ram": "32GB DDR4",
+     "ssd": "1TB NVMe",
+     "tela": "15.6\" QHD 165Hz",
+     "gpu": "NVIDIA GeForce RTX 3080",
+     "sistema_operacional": "Windows 11 Home"
+
+   }
+ ]
+ 

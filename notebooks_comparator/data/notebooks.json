@@ -1,0 +1,84 @@
+[
+  {
+    "modelo": "Acer Aspire 5 (Ryzen 7 5700U)",
+    "cpu": "Ryzen 7 5700U",
+    "ram": "16GB",
+    "ssd": "512GB NVMe",
+    "tela": "15.6' IPS Full HD",
+    "gpu": "Vega integrada",
+    "uso_indicado": [
+      "Estudante",
+      "Programador",
+      "BI"
+    ],
+    "descricao": "Equilíbrio entre performance e autonomia, bom para produtividade.",
+    "peso": "1.8kg",
+    "preco": "R$3.299",
+    "imagem": "https://m.media-amazon.com/images/I/71VnVg3Xf0L._AC_SL1500_.jpg"
+  },
+  {
+    "modelo": "ASUS TUF A15 (Ryzen 7 7735HS, RTX 2050)",
+    "cpu": "Ryzen 7 7735HS",
+    "ram": "16GB",
+    "ssd": "1TB NVMe",
+    "tela": "15.6' 144Hz IPS",
+    "gpu": "RTX 2050",
+    "uso_indicado": [
+      "Gamer",
+      "Editor de vídeo",
+      "Programador avançado"
+    ],
+    "descricao": "Focado em jogos e edição leve, bom sistema de resfriamento.",
+    "peso": "2.3kg",
+    "preco": "R$5.899",
+    "imagem": "https://m.media-amazon.com/images/I/81-5Zz+7i4L._AC_SL1500_.jpg"
+  },
+  {
+    "modelo": "Lenovo LOQ-E (i5 12ª, RTX 3050)",
+    "cpu": "i5 12ª geração",
+    "ram": "16GB",
+    "ssd": "512GB NVMe",
+    "tela": "15.6' FHD",
+    "gpu": "RTX 3050",
+    "uso_indicado": [
+      "Gamer",
+      "Criador de conteúdo"
+    ],
+    "descricao": "Bom custo-benefício para jogos e tarefas gráficas.",
+    "peso": "2.1kg",
+    "preco": "R$4.699",
+    "imagem": "https://m.media-amazon.com/images/I/71wVq0F9L7L._AC_SL1500_.jpg"
+  },
+  {
+    "modelo": "Lenovo IdeaPad Slim 3 (i5 13ª)",
+    "cpu": "i5 13ª geração",
+    "ram": "8GB (expansível)",
+    "ssd": "256GB NVMe",
+    "tela": "15.6' IPS",
+    "gpu": "Integrada",
+    "uso_indicado": [
+      "Estudante",
+      "Trabalho remoto"
+    ],
+    "descricao": "Portátil, leve, bom para escritório e estudos.",
+    "peso": "1.6kg",
+    "preco": "R$2.899",
+    "imagem": "https://m.media-amazon.com/images/I/71DjC3Z+h8L._AC_SL1500_.jpg"
+  },
+  {
+    "modelo": "VAIO FE16 (i7)",
+    "cpu": "i7 12ª geração",
+    "ram": "16GB",
+    "ssd": "1TB NVMe",
+    "tela": "16' IPS 2.5K",
+    "gpu": "Integrada / Opcional",
+    "uso_indicado": [
+      "Produtividade",
+      "Criadores casuais"
+    ],
+    "descricao": "Foco em conforto visual e acabamento premium.",
+    "peso": "1.9kg",
+    "preco": "R$6.199",
+    "imagem": "https://m.media-amazon.com/images/I/71LxX-8s0zL._AC_SL1500_.jpg"
+  }
+]
